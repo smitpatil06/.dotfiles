@@ -10,3 +10,8 @@
 ## [/Completion]
 
 fastfetch
+
+. "$HOME/.cargo/env"
+
+# Tirion environment
+if [ -f '/home/smitp/.config/tirion/env.sh' ]; then . '/home/smitp/.config/tirion/env.sh'; fi

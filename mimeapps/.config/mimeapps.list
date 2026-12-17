@@ -1,0 +1,36 @@
+[Default Applications]
+x-scheme-handler/http=zen.desktop
+x-scheme-handler/https=zen.desktop
+x-scheme-handler/chrome=zen.desktop
+text/html=firefox.desktop
+application/x-extension-htm=firefox.desktop
+application/x-extension-html=firefox.desktop
+application/x-extension-shtml=firefox.desktop
+application/xhtml+xml=firefox.desktop
+application/x-extension-xhtml=firefox.desktop
+application/x-extension-xht=firefox.desktop
+inode/directory=thunar.desktop
+text/plain=vim.desktop
+x-scheme-handler/terminal=Alacritty.desktop
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
+x-scheme-handler/claude=com.anthropic.Claude.desktop
+x-scheme-handler/jetbrains=jetbrainsd.desktop
+
+[Added Associations]
+x-scheme-handler/http=firefox.desktop;
+x-scheme-handler/https=firefox.desktop;
+x-scheme-handler/chrome=firefox.desktop;
+text/html=zen.desktop;firefox.desktop;
+application/x-extension-htm=firefox.desktop;
+application/x-extension-html=firefox.desktop;
+application/x-extension-shtml=firefox.desktop;
+application/xhtml+xml=firefox.desktop;
+application/x-extension-xhtml=firefox.desktop;
+application/x-extension-xht=firefox.desktop;
+image/jpeg=sxiv.desktop;org.nomacs.ImageLounge.desktop;feh.desktop;
+text/x-log=vim.desktop;
+image/png=org.nomacs.ImageLounge.desktop;
+image/tiff=org.nomacs.ImageLounge.desktop;
+application/x-shellscript=vim.desktop;
+video/matroska=userapp-mpv --hwdec=auto -- %f-EXA0T3.desktop;
+text/plain=Alacritty.desktop;vim.desktop;

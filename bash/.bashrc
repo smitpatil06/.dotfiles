@@ -17,6 +17,11 @@ export PI_API_BASE="http://localhost:11434/v1"
 # If not running interactively, don't do anything
 [[ $- != *i* ]] && return
 
+
+#fzf configuration
+source /usr/share/fzf/key-bindings.bash
+source /usr/share/fzf/completion.bash
+
 export HISTCONTROL=ignoreboth
 HISTSIZE=1000
 HISTFILESIZE=20000
@@ -38,8 +43,9 @@ esac
 alias rosetta='python /home/smitp/unstop/Rosetta/rosetta.py'
 export PATH="$HOME/.local/bin:$PATH"
 
-# rote bundled runtimes (node, npm, npx, deno)
-export PATH="$HOME/.rote/bin:$PATH"
+eval "$(fnm env --use-on-cd)"
 
-# rote shell integration
-[ -f ~/.rote/shell/init.sh ] && source ~/.rote/shell/init.sh
+. "$HOME/.cargo/env"
+
+# Tirion environment
+if [ -f '/home/smitp/.config/tirion/env.sh' ]; then . '/home/smitp/.config/tirion/env.sh'; fi

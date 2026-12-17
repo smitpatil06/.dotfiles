@@ -1,0 +1,15 @@
+audiorelay
+blks-git
+bt-dualboot
+claude-desktop
+dmg2img
+jetbrains-toolbox
+localsend-bin
+nomacs-git
+onlyoffice-bin
+openrazer-meta-git
+polychromatic
+vscodium-bin
+wispr-flow-appimage
+xmousepasteblock
+zen-browser-bin

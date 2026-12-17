@@ -118,7 +118,7 @@ thunar --daemon &
 feh --bg-fill --randomize ~/Wallpapers/*
 
 # 2. Start the 5-minute background loop daemon
-~/suckless/dmenu/scripts/set_wallpaper.sh --loop &
+~/Suckless/dmenu/scripts/set_wallpaper.sh --loop &
 xmousepasteblock &
 clipmenud &
 udiskie &
